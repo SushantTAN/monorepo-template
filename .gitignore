@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+out
+.cache
+*.log
+.env*
+.DS_Store
